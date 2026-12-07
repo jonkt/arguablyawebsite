@@ -43,6 +43,7 @@ document.querySelectorAll('.carousel-container').forEach((container) => {
     function updateCarousel() {
         cards.forEach((card, index) => {
             card.className = 'carousel-card';
+            card.style.opacity = '';
             const offset = (index - currentIndex + cards.length) % cards.length;
             if (offset === 0) {
                 card.classList.add('active');
@@ -153,3 +154,30 @@ async function updateDeepPhotoDownloadLink() {
 }
 
 document.addEventListener('DOMContentLoaded', updateDeepPhotoDownloadLink);
+
+// Fetch latest PostLens release hosted on arguablyawebsite
+async function updatePostLensDownloadLink() {
+    try {
+        const response = await fetch('https://api.github.com/repos/jonkt/arguablyawebsite/releases');
+        if (!response.ok) throw new Error('Network response was not ok');
+        const releases = await response.json();
+
+        for (const release of releases) {
+            if (release.draft) continue;
+            const exeAsset = (release.assets || []).find(asset => /^PostLens.*\.exe$/i.test(asset.name));
+            if (exeAsset) {
+                const downloadBtn = document.getElementById('postlens-download-btn');
+                if (downloadBtn) {
+                    downloadBtn.href = exeAsset.browser_download_url;
+                    const version = release.tag_name || release.name;
+                    downloadBtn.textContent = `Download PostLens ${version} (Windows Only)`;
+                }
+                break;
+            }
+        }
+    } catch (error) {
+        console.error('Error fetching latest PostLens release:', error);
+    }
+}
+
+document.addEventListener('DOMContentLoaded', updatePostLensDownloadLink);
