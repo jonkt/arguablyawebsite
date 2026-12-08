@@ -4,10 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arguably Limited | Making software no one asked for</title>
+    <title>Arguably Limited — Making software no one asked for</title>
+    <meta name="description"
+        content="Arguably Limited builds fast, private, local-first Windows desktop tools: PostLens, DeepPhoto Studio, and WeatherLight.">
+    <meta name="theme-color" content="#f6f5f0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -16,296 +21,95 @@
 </head>
 
 <body>
-
-    <header class="site-header">
-        <div class="logo-container">
-            <div class="logo-mark">
-                <span class="mark-content">?!</span>
+    <header class="masthead">
+        <div class="container masthead-inner">
+            <a href="#" class="brand-lockup" aria-label="Arguably Limited home">
+                <span class="brand-stamp" aria-hidden="true">?!</span>
+                <span class="brand-copy">
+                    <span class="brand-name">Arguably Limited</span>
+                    <span class="brand-mission">Making software no one asked for.</span>
+                </span>
+            </a>
+            <div class="masthead-meta">
+                <span class="mono-pill"><span id="catalog-count">03</span> Apps · Windows · Local-First</span>
             </div>
-            <h1 class="brand-name">Arguably Limited</h1>
         </div>
-
-        <p class="mission-statement">Making software no one asked for</p>
-
-        <nav class="app-nav">
-            <a href="#postlens" class="app-nav-item">
-                <img src="assets/postlens_icon.png" alt="PostLens">
-                <span>PostLens</span>
-            </a>
-            <a href="#weatherlight" class="app-nav-item">
-                <img src="assets/weatherlight_icon.png" alt="WeatherLight">
-                <span>WeatherLight</span>
-            </a>
-            <a href="#deepphoto" class="app-nav-item">
-                <img src="assets/deepphoto_icon.png" alt="DeepPhoto Studio">
-                <span>DeepPhoto</span>
-            </a>
-        </nav>
     </header>
 
-    <main>
-        <section class="product-showcase" id="postlens">
-            <div class="product-bg-container"></div>
-            <div class="product-content">
-                <div class="product-badge">Version 2.0</div>
-                <h2 class="product-title">PostLens</h2>
-                <h3 class="product-subtitle">Your email, visualized.</h3>
-                <p class="product-description">
-                    Unlock the hidden patterns in your communication. PostLens 2.0 transforms Outlook
-                    <code>.pst</code> and <code>.ost</code> archives into a dark-mode interactive analytics suite,
-                    running 100% locally on your PC with zero cloud uploads.
-                </p>
-
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">🔒</div>
-                        <h4>100% Private &amp; Local</h4>
-                        <p>Your data never leaves your device. Analyzes local PST/OST archives directly—with smart
-                            caching and locked-file support.
-                        </p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="18" cy="5" r="3"></circle>
-                                <circle cx="6" cy="12" r="3"></circle>
-                                <circle cx="18" cy="19" r="3"></circle>
-                                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                            </svg>
-                        </div>
-                        <h4>8 Analytics Tabs</h4>
-                        <p>Explore KPIs, P90 response times, social graphs, heatmaps, work habits &amp; health, and
-                            click-to-inspect contact profiles.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🎛️</div>
-                        <h4>Smart Filters &amp; Reports</h4>
-                        <p>Filter by folder, date, or contact, tune timezones, merge aliases, and export dark HTML or
-                            multi-page PDF reports.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">⚡</div>
-                        <h4>Fast Portable App</h4>
-                        <p>Single standalone executable with zero installation—automatically adapts to speed through
-                            gigabyte archives.</p>
-                    </div>
-                </div>
-
-                <div class="cta-container">
-                    <a href="https://github.com/jonkt/arguablyawebsite/releases/download/v2.0/PostLens-2.0.exe"
-                        id="postlens-download-btn" class="btn btn-primary">Download PostLens v2.0 (Windows Only)</a>
-
-                    <div class="tooltip-container">
-                        <button class="btn btn-secondary tooltip-trigger">Don't use Outlook?</button>
-                        <div class="tooltip-text">
-                            No worries! Outlook is free from Microsoft, and is probably already on your PC.
-                            Open it, add your email account, and wait for your emails to sync.
-                            Once they have, run PostLens to analyze your email!
-                        </div>
-                    </div>
-                </div>
+    <main class="container page">
+        <section class="shelf-section" aria-label="Software catalog">
+            <div class="shelf-header">
+                <span class="eyebrow">Catalog</span>
+                <span class="shelf-hint">Select a release to inspect screenshots &amp; download</span>
             </div>
-
-            <div class="product-visual">
-                <div class="carousel-container">
-                    <div class="carousel-card" style="--i:0">
-                        <img src="assets/postlens_overview.png" alt="PostLens v2.0 Overview & KPI Banner">
-                    </div>
-                    <div class="carousel-card" style="--i:1">
-                        <img src="assets/postlens_health.png" alt="PostLens v2.0 Work Habits & Health">
-                    </div>
-                    <div class="carousel-card" style="--i:2">
-                        <img src="assets/postlens_social.png" alt="PostLens v2.0 Social Graph & Reciprocity">
-                    </div>
-                    <div class="carousel-card" style="--i:3">
-                        <img src="assets/postlens_content.png" alt="PostLens v2.0 Content & Sentiment Analysis">
-                    </div>
-                    <div class="carousel-card" style="--i:4">
-                        <img src="assets/postlens_timecards.png" alt="PostLens v2.0 Activity Timecards & Timezone">
-                    </div>
-                </div>
-            </div>
+            <div id="app-shelf" class="app-shelf" role="tablist" aria-label="Arguably Limited applications"></div>
         </section>
 
-        <div class="section-divider"></div>
+        <section id="app-stage" class="stage" role="tabpanel" aria-live="polite"></section>
 
-        <section class="product-showcase" id="weatherlight">
-            <div class="product-bg-container"
-                style="background: radial-gradient(circle at center, rgba(129, 140, 248, 0.1), transparent 70%);"></div>
-            <div class="product-content">
-                <div class="product-badge"
-                    style="background: rgba(129, 140, 248, 0.2); color: var(--accent-secondary);">Now Much Smaller!
-                </div>
-                <h2 class="product-title">WeatherLight</h2>
-                <h3 class="product-subtitle">Visualize your weather forecast.</h3>
-                <p class="product-description">
-                    Enjoy a glanceable weather forecast using your Kuando Busylight. Freeware that runs quietly in the
-                    background, and
-                    also displays the forecast in your system tray.
-                </p>
-
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">🌡️</div>
-                        <h4>Simple Viz</h4>
-                        <p>Color for temperature, pulsing for precipitation. Know what to expect in an instant.
-                        </p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">✨</div>
-                        <h4>Automatic Setup</h4>
-                        <p>Automatically detects your location and weather forecast. Customizable to your liking.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🔌</div>
-                        <h4>Hardware Ready</h4>
-                        <p>Native integration with Kuando Busylight. Plug-and-play support with auto-detection.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">💼</div>
-                        <h4>Portable App</h4>
-                        <p>Unobtrusive design that sits in your system tray. No installation required.</p>
-                    </div>
-
-                </div>
-
-                <div class="cta-container">
-                    <a href="https://github.com/jonkt/weatherlight/releases/download/v1.3/WeatherLight-1.3.exe"
-                        id="weatherlight-download-btn" class="btn btn-primary">Download WeatherLight v1.3 (Windows
-                        Only)</a>
-
-                    <div class="tooltip-container">
-                        <button class="btn btn-secondary tooltip-trigger">Don't have a Kuando Busylight?</button>
-                        <div class="tooltip-text">
-                            No worries! WeatherLight will still work, and will show you the weather forecast in the
-                            system tray. <a href="https://busylight.com/" target="_blank" rel="noopener noreferrer">Or
-                                you can get yourself a Busylight!</a>
-                        </div>
-                    </div>
-
-                    <a href="https://github.com/jonkt/weatherlight/" target="_blank" rel="noopener noreferrer"
-                        class="btn btn-secondary">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                            </path>
-                        </svg>
-                        Source Code
-                    </a>
-                </div>
+        <noscript>
+            <div class="noscript-fallback">
+                <h2>Arguably Limited Software Catalog</h2>
+                <p>Enable JavaScript for the interactive preview gallery, or download directly below:</p>
+                <ul>
+                    <li><a href="https://github.com/jonkt/arguablyawebsite/releases/download/v2.0/PostLens-2.0.exe">PostLens v2.0 (Windows)</a></li>
+                    <li><a href="https://github.com/jonkt/DeepPhoto/releases/download/v1.0.0/DeepPhotoStudio-1.0.0.exe">DeepPhoto Studio v1.0.0 (Windows)</a></li>
+                    <li><a href="https://github.com/jonkt/weatherlight/releases/download/v1.3/WeatherLight-1.3.exe">WeatherLight v1.3 (Windows)</a></li>
+                </ul>
             </div>
-
-            <div class="product-visual">
-                <img src="assets/Busylight-GIF.gif" alt="WeatherLight Demo"
-                    style="max-width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-            </div>
-        </section>
-
-        <div class="section-divider"></div>
-
-        <section class="product-showcase" id="deepphoto">
-            <div class="product-bg-container"
-                style="background: radial-gradient(circle at center, rgba(245, 158, 11, 0.1), transparent 70%);"></div>
-            <div class="product-content">
-                <div class="product-badge"
-                    style="background: rgba(245, 158, 11, 0.2); color: #fbbf24;">Open Source · GPL-3.0
-                </div>
-                <h2 class="product-title">DeepPhoto Studio</h2>
-                <h3 class="product-subtitle">Turn any photo into a 3D-printable relief.</h3>
-                <p class="product-description">
-                    Convert portraits, pets, and landscapes (HEIC, JPG, PNG) into watertight, print-ready
-                    bas-relief STL plaques or multi-color Bambu Studio 3MF assemblies—sculpted locally with AI depth.
-                </p>
-
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">🧠</div>
-                        <h4>Local AI Depth</h4>
-                        <p>Automatic DirectML GPU acceleration (NVIDIA, AMD, Intel) with multi-core CPU fallback.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🖨️</div>
-                        <h4>Multi-Color .3MF</h4>
-                        <p>Exports watertight meshes with separate AMS filament parts for plaques and 3D captions.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">🖼️</div>
-                        <h4>Frames &amp; 3D Text</h4>
-                        <p>Sculpt beveled, flat, or rounded border frames with raised or flush-inlay 3D typography.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">💼</div>
-                        <h4>Single Portable App</h4>
-                        <p>Zero Python setup—just run the portable .exe or drag a photo straight onto it via CLI.</p>
-                    </div>
-                </div>
-
-                <div class="cta-container">
-                    <a href="https://github.com/jonkt/DeepPhoto/releases/download/v1.0.0/DeepPhotoStudio-1.0.0.exe"
-                        id="deepphoto-download-btn" class="btn btn-primary">Download DeepPhoto Studio v1.0.0 (Windows
-                        Only)</a>
-
-                    <div class="tooltip-container">
-                        <button class="btn btn-secondary tooltip-trigger">How does the AI work?</button>
-                        <div class="tooltip-text">
-                            DeepPhoto Studio runs 100% locally on your PC—your photos never leave your device. On first
-                            run, it downloads the open-source Depth Anything V2 model once to your local cache (~370 MB)
-                            and fuses depth with edge-preserving luminance detail.
-                        </div>
-                    </div>
-
-                    <a href="https://github.com/jonkt/DeepPhoto/" target="_blank" rel="noopener noreferrer"
-                        class="btn btn-secondary">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                            </path>
-                        </svg>
-                        Source Code
-                    </a>
-                </div>
-            </div>
-
-            <div class="product-visual">
-                <div class="carousel-container">
-                    <div class="carousel-card" style="--i:0">
-                        <img src="assets/deepphoto_3d.png" alt="DeepPhoto Studio 3D Relief">
-                    </div>
-                    <div class="carousel-card" style="--i:1">
-                        <img src="assets/deepphoto_split.png" alt="DeepPhoto Studio Split Compare">
-                    </div>
-                    <div class="carousel-card" style="--i:2">
-                        <img src="assets/deepphoto_depth.png" alt="DeepPhoto Studio AI Depth">
-                    </div>
-                </div>
-            </div>
-        </section>
+        </noscript>
     </main>
 
-    <footer class="site-footer">
-        <p>&copy; 2026 Arguably Limited. All rights reserved.</p>
+    <footer class="colophon">
+        <div class="container colophon-inner">
+            <span>&copy; 2026 Arguably Limited. All rights reserved.</span>
+            <span>Static site — no cookies, no trackers, zero telemetry.</span>
+        </div>
     </footer>
 
-        <div id="smartscreen-modal" class="modal">
-            <div class="modal-content">
-                <h3>A word of warning</h3>
-                <p>You may see a Microsoft SmartScreen warning when you first run this app, because I am a solo
-                    developer
-                    and haven't paid for an expensive code signing certificate.</p>
-                <p>You can get past it by clicking <strong>"More Info"</strong> and then <strong>"Run Anyway"</strong>
-                </p>
-                <div class="cta-container" style="justify-content: center; margin-top: 1.5rem;">
-                    <button id="proceed-download" class="btn btn-primary">I Understand, Download Anyway</button>
-                    <button id="cancel-download" class="btn btn-secondary">Cancel</button>
+    <!-- Full-Resolution Screenshot Lightbox -->
+    <div id="lightbox-modal" class="modal lightbox-modal" role="dialog" aria-modal="true"
+        aria-labelledby="lightbox-caption" aria-hidden="true">
+        <div class="lightbox-frame">
+            <div class="lightbox-bar">
+                <span id="lightbox-counter" class="mono-pill lightbox-counter">1 / 1</span>
+                <div class="lightbox-controls">
+                    <button type="button" id="lightbox-prev" class="icon-btn" aria-label="Previous screenshot"></button>
+                    <button type="button" id="lightbox-next" class="icon-btn" aria-label="Next screenshot"></button>
+                    <button type="button" id="lightbox-close" class="icon-btn" aria-label="Close preview"></button>
                 </div>
             </div>
+            <div class="lightbox-media-wrap">
+                <img id="lightbox-image" src="" alt="">
+            </div>
+            <p id="lightbox-caption" class="lightbox-caption"></p>
         </div>
+    </div>
 
-        <script src="script.js"></script>
+    <!-- Windows SmartScreen Notice Modal -->
+    <div id="smartscreen-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="smartscreen-title"
+        aria-hidden="true">
+        <div class="modal-card">
+            <span class="eyebrow">Download Notice</span>
+            <h3 id="smartscreen-title">A quick Windows SmartScreen note</h3>
+            <p>
+                You may see a Microsoft SmartScreen warning the first time you launch this portable
+                <code>.exe</code>, simply because I ship these tools independently without a paid code-signing
+                certificate.
+            </p>
+            <p>
+                To run it, click <strong>More info</strong> in the Windows prompt and choose
+                <strong>Run anyway</strong>.
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="proceed-download" class="btn btn-primary">Download Anyway</button>
+                <button type="button" id="cancel-download" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="apps.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
